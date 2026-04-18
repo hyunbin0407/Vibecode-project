@@ -12,6 +12,7 @@
 | # | 프로젝트 | 설명 | 상태 |
 |---|---------|------|------|
 | 01 | [콘솔 가계부 앱](./01-budget-app/) | 항목 추가/삭제/조회, 카테고리·월별 분류, CSV 저장 | ✅ 완료 |
+| 02 | [단어 암기 플래시 카드](./02-flashcard-app/) | 단어 추가/삭제/수정, 랜덤 퀴즈, 틀린 단어 재출제, CSV 저장 | ✅ 완료 |
 
 > 새 프로젝트를 추가할 때마다 이 표에 한 줄씩 추가합니다.
 
@@ -30,11 +31,12 @@ Vibecode-project/
 │       ├── Main.java
 │       └── budget/
 │
-├── 02-xxx/                 다음 프로젝트 (추가 예정)
+├── 02-flashcard-app/       단어 암기 플래시 카드
 │   ├── README.md
-│   ├── 02-xxx.iml
+│   ├── 02-flashcard-app.iml
 │   └── src/
-│       └── Main.java
+│       ├── Main.java
+│       └── flashcard/
 │
 └── .idea/                  IntelliJ 공통 설정
     └── modules.xml
@@ -57,3 +59,4 @@ Vibecode-project/
 | 날짜 | 프로젝트 | 내용 |
 |------|---------|------|
 | 2026-04-15 | 01-budget-app | 콘솔 가계부 앱 구현 완료 |
+| 2026-04-18 | 02-flashcard-app | 단어 암기 플래시 카드 구현 완료 |
